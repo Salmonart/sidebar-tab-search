@@ -1,0 +1,14 @@
+schema_version = "1.0.0"
+
+id = "sidebar_tab_search"
+version = "1.2.2"
+name = "Sidebar Tab Search"
+tagline = "Search sidebar tabs and add-ons and jump straight to them"
+maintainer = "Ferdine"
+type = "add-on"
+website = "https://github.com/Salmonart/sidebar-tab-search"
+
+blender_version_min = "4.2.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
+tags = ["User Interface", "3D View"]
